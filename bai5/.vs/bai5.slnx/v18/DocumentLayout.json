@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Documents\\l\u1EADp tr\u00ECnh C#\\bai5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0014373-7FBC-4994-B051-1CD37D7CF394}|bai5\\bai5.csproj|c:\\users\\admin\\onedrive\\documents\\l\u1EADp tr\u00ECnh c#\\bai5\\bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0014373-7FBC-4994-B051-1CD37D7CF394}|bai5\\bai5.csproj|solutionrelative:bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Documents\\l\u1EADp tr\u00ECnh C#\\bai5\\bai5\\Program.cs",
+              "RelativeDocumentMoniker": "bai5\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Documents\\l\u1EADp tr\u00ECnh C#\\bai5\\bai5\\Program.cs",
+              "RelativeToolTip": "bai5\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:21:03.825Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

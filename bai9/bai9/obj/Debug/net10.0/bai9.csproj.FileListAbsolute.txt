@@ -1,0 +1,14 @@
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\bin\Debug\net10.0\bai9.exe
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\bin\Debug\net10.0\bai9.deps.json
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\bin\Debug\net10.0\bai9.runtimeconfig.json
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\bin\Debug\net10.0\bai9.dll
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\bin\Debug\net10.0\bai9.pdb
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.dll
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\refint\bai9.dll
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.pdb
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\bai9.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Documents\lập trình C#\bai9\bai9\obj\Debug\net10.0\ref\bai9.dll
